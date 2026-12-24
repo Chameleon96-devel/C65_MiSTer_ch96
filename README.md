@@ -1,5 +1,11 @@
 # Commodore 65 for MiSTer
 
+> **Chameleon96** — See [build, installation and memory map](CH96.md).
+> Use `C65_ch96.qpf` with the pinned template and the onboard 512 MiB DDR3L.
+> The board needs no SDRAM or PSRAM add-on. Supply a 128 KiB C65 system
+> ROM at `/media/fat/games/C65/boot.rom`. The project and SDRAM
+> instructions below describe the upstream DE10-Nano build.
+
 A from-scratch Commodore 65 core for the MiSTer (DE10-Nano). It recreates
 the original C65 (4510 CPU, VIC-III, F018 DMA, F011 floppy controller, two
 SIDs) and boots the original Commodore ROMs to BASIC 10, with the internal
